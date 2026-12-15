@@ -79,5 +79,9 @@
   ],
   "overlay_every_sec": 25,
   "bounce": true,
-  "thumb_engine": "none"
+  "thumb_engine": "none",
+  "popups": false,
+  "hook_pages": false,
+  "intro": false,
+  "outro": false
 }
